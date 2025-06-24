@@ -108,7 +108,7 @@ Welcome to the Fixes--Article wiki!
 
 sh
 	
-git clone git@github.com:PLP-WebTechnologies/introduction-to-css-Haymanot77.git
+git clone "the ssh url"
 ### Summary
 Generate an SSH key if you don’t have one.
 Add your SSH key to the SSH agent.
